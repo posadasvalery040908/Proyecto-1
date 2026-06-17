@@ -1,0 +1,23 @@
+[
+  {
+    "id": 1,
+    "nombrePrueba": "Alcalinidad pH",
+    "resultado": "6.8 - Neutro",
+    "especificaciones": "Prueba de pH realizada en solución acuosa de la planta",
+    "imagen": "https://via.placeholder.com/200?text=pH+Test"
+  },
+  {
+    "id": 2,
+    "nombrePrueba": "Presencia de Taninos",
+    "resultado": "Positivo",
+    "especificaciones": "Prueba de reactivo de hierro para detectar taninos",
+    "imagen": "https://via.placeholder.com/200?text=Taninos"
+  },
+  {
+    "id": 3,
+    "nombrePrueba": "Contenido de Humedad",
+    "resultado": "8.2%",
+    "especificaciones": "Medición de humedad en muestra deshidratada",
+    "imagen": "https://via.placeholder.com/200?text=Humedad"
+  }
+]

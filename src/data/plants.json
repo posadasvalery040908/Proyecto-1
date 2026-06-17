@@ -1,0 +1,62 @@
+[
+  {
+    "id": 1,
+    "nombreComun": "Manzanilla",
+    "nombreCientifico": "Matricaria chamomilla",
+    "nombreMazahua": "Nduí",
+    "imagen": "https://via.placeholder.com/200?text=Manzanilla",
+    "origen": "Región mediterránea",
+    "descripcion": "Planta herbácea anual de flores blancas y amarillas. Ayuda a relajar, mejora la digestión y alivia malestares estomacales. Sus flores se utilizan tradicionalmente para infusiones calmantes.",
+    "usoMedicinal": "Té, baños, compresas",
+    "importanciaCultural": "Planta sagrada utilizada en rituales de sanación ancestral. Los pueblos mazahuas la consideran un regalo de los abuelos para el bienestar familiar.",
+    "composicionPoetica": "Flor de paz, regalo del abuelo, en cada sorbo, calor y consuelo"
+  },
+  {
+    "id": 2,
+    "nombreComun": "Hierbabuena",
+    "nombreCientifico": "Mentha spicata",
+    "nombreMazahua": "Ndé jú",
+    "imagen": "https://via.placeholder.com/200?text=Hierbabuena",
+    "origen": "Región mediterránea y Asia",
+    "descripcion": "Planta perenne aromática con hojas verdes intensas. Facilita la digestión, refresca el aliento y ayuda a aliviar dolores de cabeza. Su aroma característico es muy apreciado en la cocina tradicional.",
+    "usoMedicinal": "Infusiones, ensaladas, aromáticos",
+    "importanciaCultural": "Utilizada en ceremonias de purificación y como ofrenda en rituales mazahuas. Simboliza la renovación y la claridad mental.",
+    "composicionPoetica": "Verde hoja de frescura, guardiana del pensamiento claro, aliento de la montaña en cada brisa"
+  },
+  {
+    "id": 3,
+    "nombreComun": "Ruda",
+    "nombreCientifico": "Ruta graveolens",
+    "nombreMazahua": "Jara",
+    "imagen": "https://via.placeholder.com/200?text=Ruda",
+    "origen": "Región mediterránea",
+    "descripcion": "Planta arbustiva con hojas aromáticas y pequeñas flores amarillas. Conocida por sus propiedades protectoras y purificadoras. Se utiliza para alejar energías negativas y limpiar espacios sagrados.",
+    "usoMedicinal": "Baños rituales, infusiones moderadas, talismán",
+    "importanciaCultural": "Planta protectora fundamental en la espiritualidad mazahua. Se cuelga en puertas y se lleva como amuleto de protección familiar.",
+    "composicionPoetica": "Guardiana de umbrales, escudo de luz ancestral, protectora de alma y hogar"
+  },
+  {
+    "id": 4,
+    "nombreComun": "Árnica",
+    "nombreCientifico": "Arnica montana",
+    "nombreMazahua": "Tsa ndé",
+    "imagen": "https://via.placeholder.com/200?text=Arnica",
+    "origen": "Montañas de Europa",
+    "descripcion": "Planta con flores amarillas vibrantes. Ampliamente utilizada para reducir inflamación, moretones y dolores musculares. Su aceite es muy efectivo para masajes terapéuticos.",
+    "usoMedicinal": "Aceites, cataplasmas, cremas",
+    "importanciaCultural": "Considerada por los mazahuas como la planta de los guerreros, símbolo de fuerza y recuperación ante adversidades.",
+    "composicionPoetica": "Flor de oro que sana heridas, fortalece al caído, trae la victoria al cuerpo cansado"
+  },
+  {
+    "id": 5,
+    "nombreComun": "Eucalipto",
+    "nombreCientifico": "Eucalyptus globulus",
+    "nombreMazahua": "Já nthó",
+    "imagen": "https://via.placeholder.com/200?text=Eucalipto",
+    "origen": "Australia",
+    "descripcion": "Árbol de hoja perenne con aroma intenso y penetrante. Excelente para despejar las vías respiratorias, aliviar la tos y mejorar la respiración. Su vapor es muy beneficioso en inhalaciones.",
+    "usoMedicinal": "Inhalaciones, tés, vaporizaciones",
+    "importanciaCultural": "Incorporado a la medicina mazahua como planta de claridad respiratoria y conexión con el aire sagrado.",
+    "composicionPoetica": "Aliento de montaña que limpia pulmones, abre caminos al aire puro, voz clara del bosque"
+  }
+]

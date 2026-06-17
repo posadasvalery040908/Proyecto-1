@@ -1,0 +1,32 @@
+[
+  {
+    "id": 1,
+    "idPlanta": 1,
+    "nombrePlanta": "Manzanilla",
+    "reflexion": "En cada flor blanca habita la sabiduría de nuestros ancestros, un regalo del tiempo para los hijos de la tierra. Su aroma nos trae paz a través de los siglos."
+  },
+  {
+    "id": 2,
+    "idPlanta": 2,
+    "nombrePlanta": "Hierbabuena",
+    "reflexion": "Verde hoja de renovación, tú enseñas que cada día es una oportunidad para respirar claro y pensar profundo como las raíces en la tierra fértil."
+  },
+  {
+    "id": 3,
+    "idPlanta": 3,
+    "nombrePlanta": "Ruda",
+    "reflexion": "Guardiana sagrada de los umbrales, proteges nuestras casas como los abuelos protegían a sus pueblos. En ti vive la fuerza de la protección ancestral."
+  },
+  {
+    "id": 4,
+    "idPlanta": 4,
+    "nombrePlanta": "Árnica",
+    "reflexion": "Flor de oro que restaura lo quebrado, simbolo de que incluso el cuerpo cansado encuentra su camino hacia la sanación con paciencia y fe."
+  },
+  {
+    "id": 5,
+    "idPlanta": 5,
+    "nombrePlanta": "Eucalipto",
+    "reflexion": "Tu aliento limpia los caminos del espíritu, recordándonos que siempre existe aire puro en lo alto, siempre hay claridad esperando ser respirada."
+  }
+]
